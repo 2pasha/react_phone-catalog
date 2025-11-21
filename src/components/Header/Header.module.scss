@@ -227,6 +227,23 @@
   }
 }
 
+.mobileActions {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  margin-top: 20px;
+
+  button {
+    width: 100%;
+    padding: 10px;
+  }
+
+  select {
+    width: 100%;
+    padding: 10px;
+  }
+}
+
 .actions button {
   margin-left: 16px;
   background: none;
@@ -236,15 +253,15 @@
   cursor: pointer;
   transition: all 0.3s ease;
 
-  &:hover {
-    color: var(--accent-active);
-    transform: scale(1.1);
-  }
-
   @media (max-width: 1199px) and (min-width: 700px) {
     font-size: 20px;
     margin-left: 12px;
   }
+}
+
+.actions button:hover {
+  color: var(--accent-active);
+  transform: scale(1.1);
 }
 
 .lang {
@@ -384,10 +401,6 @@
   text-align: center;
   transition: all 0.3s ease;
 
-  &:hover {
-    color: var(--accent-active);
-  }
-
   &.active {
     text-decoration: underline;
     text-decoration-thickness: 2px;
@@ -403,17 +416,21 @@
   text-decoration: none;
   transition: all 0.3s ease;
 
-  &:hover {
-    color: var(--accent-active);
-    padding-left: 5px;
-  }
-
   &.active {
     text-decoration: underline;
     text-decoration-thickness: 2px;
     text-underline-offset: 4px;
     color: var(--accent-active);
   }
+}
+
+.mobileNav a:hover {
+  color: var(--accent-active);
+}
+
+.mobileDropdownMenu a:hover {
+  color: var(--accent-active);
+  padding-left: 5px;
 }
 
 .mobileDropdown {
@@ -438,23 +455,6 @@
     display: flex;
     opacity: 1;
     max-height: 200px;
-  }
-}
-
-.mobileActions {
-  display: flex;
-  flex-direction: row;
-  gap: 10px;
-  margin-top: 20px;
-
-  button {
-    width: 100%;
-    padding: 10px;
-  }
-
-  select {
-    width: 100%;
-    padding: 10px;
   }
 }
 
